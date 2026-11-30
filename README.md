@@ -22,7 +22,7 @@ These packages are git submodules for this packages
 
 ===> [Have a look at the wiki](https://github.com/VictorDubois/krabi/wiki) <===
 
-- [Recalage sur bordures, zones, IHM, démarrage sans tirette](https://github.com/VictorDubois/goal_strategy/blob/main/docs/RECALAGE.md)
+- [Recalage sur bordures, IHM, démarrage sans tirette](https://github.com/VictorDubois/goal_strategy/blob/main/docs/RECALAGE.md)
 
 # Clone
 
