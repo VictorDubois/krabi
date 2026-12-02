@@ -40,7 +40,7 @@ def generate_launch_description():
     # False : le match attend `ros2 service call /krabi_ns/start_match std_srvs/srv/Trigger`
     auto_start_launch_arg = DeclareLaunchArgument(
         'auto_start',
-        default_value='False'
+        default_value='True'
     )
     tirette_spawn = Node(package='krabi_bringup',
               executable='tirette.py',
