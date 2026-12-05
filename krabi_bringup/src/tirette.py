@@ -32,7 +32,7 @@ def main():
         n += 1
         publisher.publish(msg)
         node.get_logger().info('Published: %r' % msg.data)
-        rclpy.spin_once(node)
+        rclpy.spin_once(node, timeout_sec=0.1)
         sleep(0.1)
 
     msg.data = True  
@@ -40,7 +40,7 @@ def main():
     while rclpy.ok():
         publisher.publish(msg)
         node.get_logger().info('Published: %r' % msg.data)
-        rclpy.spin_once(node)
+        rclpy.spin_once(node, timeout_sec=0.1)
         sleep(0.1)
 
     node.destroy_node()
