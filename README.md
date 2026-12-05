@@ -70,6 +70,7 @@ colcon build --merge-install --symlink-install --cmake-args '-DCMAKE_BUILD_TYPE=
 - `alias krabiSimu="krabi && ros2 launch krabi_description spawn_world.py gui:=False"` 
 - `alias krabiRun="krabi && ros2 launch krabi_bringup krabi_launch.py xRobotPos:=-1.25  yRobotPos:=-0.75 zRobotOrientation:=1.570796327 isBlue:=True use_aruco:=False use_lidar_loc:=False"`
 - `alias krabiRunAndSimu="krabi && ros2 launch krabi_bringup krabi_start_simu.py gui:=False xRobotPos:=-1.25  yRobotPos:=-0.75 zRobotOrientation:=1.570796327 isBlue:=True use_aruco:=False use_lidar_loc:=False"` (option: world:=table2026Full.world pour avoir les éléments de jeu)
+- Try the recalage bordure in simulation: add `hold_tirette:=True` to `krabiRunAndSimu`, then `ros2 service call /krabi_ns/start_recalage std_srvs/srv/Trigger` (before or after the init), and `ros2 service call /krabi_ns/pull_tirette std_srvs/srv/Trigger` to start the match (see [goal_strategy](https://github.com/VictorDubois/goal_strategy#recalage-bordure-before-the-match))
 - `alias krabuild="krabi && colcon build --merge-install --symlink-install --cmake-args '-DCMAKE_BUILD_TYPE=RelWithDebInfo' '-DCMAKE_EXPORT_COMPILE_COMMANDS=On' -Wall -Wextra -Wpedantic"`
 - `alias krabiTest="krabuild && colcon test --packages-skip ros2_aruco ros2_aruco_interfaces"`
 
