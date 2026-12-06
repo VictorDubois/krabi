@@ -64,7 +64,6 @@ colcon build --merge-install --symlink-install --cmake-args '-DCMAKE_BUILD_TYPE=
 ```
 (see alias krabuild bellow)
 
-
 ## Usefull aliases
 - `alias krabi="source /opt/ros/jazzy/setup.bash && cd <path_to_workspace> && source install/local_setup.bash && export GZ_PARTITION=krabigz && export ROS_DOMAIN_ID=0` 
 - `alias krabiSimu="krabi && ros2 launch krabi_description spawn_world.py gui:=False"` 
@@ -80,6 +79,10 @@ To run the robot within the simulation do:
 ## Test
 To run the unit tests (currently takes about 1min):
 - krabiTest
+
+## Cross build
+
+To speedup building on the raspberry pi (full rebuild in ~15min on a rapsi 5 4GB, and ~1h15 on a raspi 4 2GB), you can use this repository: [Krabi Cross Build](https://github.com/VictorDubois/krabi-cross-build)
 
 # What to do for a new year/rules
 - [Update the simulation](https://github.com/VictorDubois/krabby_description/blob/main/README.md#what-to-do-for-a-new-yearrules)
