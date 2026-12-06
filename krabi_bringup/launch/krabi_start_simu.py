@@ -71,7 +71,6 @@ def generate_launch_description():
             'use_lidar_loc':     use_lidar_loc,
             'isSimulation':      'True',
             'hold_tirette':      LaunchConfiguration('hold_tirette'),
-            'odometry':          LaunchConfiguration('odometry'),
         }.items()
     )
 
@@ -86,9 +85,6 @@ def generate_launch_description():
         DeclareLaunchArgument('gui',               default_value='False'),
         # True: the simulated tirette waits for the service pull_tirette (to try the recalage bordure)
         DeclareLaunchArgument('hold_tirette',      default_value='False'),
-        # 'wheels': odometry of free odometric wheels, which stop against a wall like the real robot's
-        # (needed by the recalage bordure). 'driven': odometry of the driven wheels, which slip
-        DeclareLaunchArgument('odometry',          default_value='wheels'),
         DeclareLaunchArgument('gz_world',          default_value='table2026.world'),
         kill_gz,
         RegisterEventHandler(
