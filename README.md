@@ -76,6 +76,7 @@ colcon build --merge-install --symlink-install --cmake-args '-DCMAKE_BUILD_TYPE=
 To run the robot within the simulation do:
 - krabiRunAndSimu
 
+
 ## Test
 To run the unit tests (currently takes about 1min):
 - krabiTest
