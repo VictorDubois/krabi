@@ -29,7 +29,7 @@ def main():
 
     node.get_logger().info('Publish: %r' % msg.data)
     n = 0
-    while rclpy.ok() and ((n < (100 + 50) and auto_pulled) and not pulled):  # Publish the message for 5s + 10s (homing), or until pulled
+    while rclpy.ok() and ((n < (100 + 50) or not auto_pulled) and not pulled):  # Publish the message for 5s + 10s (homing), or until pulled
         n += 1
         publisher.publish(msg)
         rclpy.spin_once(node, timeout_sec=0.1)
