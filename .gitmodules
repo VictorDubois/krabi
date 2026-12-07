@@ -1,21 +1,29 @@
 [submodule "goal_strategy"]
 	path = goal_strategy
-	url = git@github.com:VictorDubois/goal_strategy.git
+	# TEMPORARY, to be reverted before merging: the PR branch lives on this fork
+	url = git@github.com:Acidpix/goal_strategy.git
+	branch = feature/recalage-bordure
 [submodule "lidar_strategy"]
 	path = lidar_strategy
 	url = git@github.com:VictorDubois/lidar_strategy.git
 [submodule "krabi-msgs"]
 	path = krabi-msgs
-	url = git@github.com:VictorDubois/krabi-msgs.git
+	# TEMPORARY, to be reverted before merging: the PR branch lives on this fork
+	url = git@github.com:Acidpix/krabi-msgs.git
+	branch = feature/recalage-bordure
 [submodule "main-strategy"]
 	path = main-strategy
-	url = git@github.com:VictorDubois/main-strategy.git
+	# TEMPORARY, to be reverted before merging: the PR branch lives on this fork
+	url = git@github.com:Acidpix/main-strategy.git
+	branch = feature/recalage-bordure
 [submodule "krabi_python_serial_broker"]
 	path = krabi_python_serial_broker
 	url = git@github.com:VictorDubois/krabi_python_serial_broker.git
 [submodule "krabi_gpio"]
 	path = krabi_gpio
-	url = git@github.com:VictorDubois/krabi_gpio.git
+	# TEMPORARY, to be reverted before merging: the PR branch lives on this fork
+	url = git@github.com:Acidpix/krabi_gpio.git
+	branch = feature/recalage-bordure
 [submodule "krabi_fast_serial_broker"]
 	path = krabi_fast_serial_broker
 	url = git@github.com:VictorDubois/krabi_fast_serial_broker.git
